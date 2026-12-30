@@ -1,0 +1,6 @@
+{
+  "name": "OWL",
+  "description": "بوابة عربية لمواقع وأدوات مجانية في التعليم والبرمجة والتصميم والمكتب والكتب مع بحث وأقسام ومفضلة ومؤقت بومودورو.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
